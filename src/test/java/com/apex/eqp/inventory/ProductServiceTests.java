@@ -72,6 +72,6 @@ class ProductServiceTests {
         Assertions.assertNotNull(productService.findById(loadedProduct.getId()).orElse(null));
     }
 
-    // Write your tests below
+    // Write your tests below for get all products expected identify the issue and trace it and run it
 
 }

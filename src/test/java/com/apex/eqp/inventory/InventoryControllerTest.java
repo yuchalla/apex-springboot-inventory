@@ -46,5 +46,12 @@ class InventoryControllerTest {
                         .contentType(MediaType.APPLICATION_JSON)
         ).andExpect(status().isOk());
     }
+    
+    
+    
+    @Test
+    void testGetAllProducts() throws Exception{
+    mockMvc.
+    }
 
 }
